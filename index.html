@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redefining Participation</title>
+    <meta name="description" content="An immersive exploration of university participation and the value of silence.">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <div id="progress-bar"></div>
+
+    <nav id="step-dots" aria-label="Section navigation">
+        <div class="step-dot active" data-target="opening" title="Opening"></div>
+        <div class="step-dot" data-target="part1" title="The Conflict"></div>
+        <div class="step-dot" data-target="part2" title="The Standard"></div>
+        <div class="step-dot" data-target="part3" title="Grade Game"></div>
+        <div class="step-dot" data-target="part4" title="The Pressure"></div>
+        <div class="step-dot" data-target="part5" title="The World"></div>
+        <div class="step-dot" data-target="part6" title="Resolution"></div>
+    </nav>
+
+    <div id="toast"></div>
+
+    <div class="container">
+
+        <section id="opening">
+            <div class="bg-layer" style="background-image: url('assets/opening_classroom.png');"></div>
+            <div class="overlay"></div>
+            <span class="float-dot"
+                style="width:5px;height:5px;left:20%;bottom:15%;background:#e8d5b0;--dur:9s;--delay:0s;--max-opacity:0.3"></span>
+            <span class="float-dot"
+                style="width:3px;height:3px;left:55%;bottom:10%;background:#e8d5b0;--dur:12s;--delay:2s;--max-opacity:0.2"></span>
+            <span class="float-dot"
+                style="width:4px;height:4px;left:75%;bottom:20%;background:#e8d5b0;--dur:10s;--delay:4s;--max-opacity:0.25"></span>
+            <div class="content">
+                <h1>Redefining Participation</h1>
+                <p class="subtitle">Black Lion</p>
+            </div>
+            <div class="scroll-hint">
+                <span>Scroll</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </section>
+
+        <section id="part1">
+            <div class="bg-layer" id="bg-part1-1" style="background-image: url('assets/students_discussion.png');"></div>
+            <div class="bg-layer" id="bg-part1-2" style="background-image: url('assets/student_quiet.png'); opacity: 0;"></div>
+            <div class="overlay"></div>
+            <span class="float-dot"
+                style="width:4px;height:4px;left:15%;bottom:20%;background:#7eb8d4;--dur:10s;--delay:1s;--max-opacity:0.3"></span>
+            <span class="float-dot"
+                style="width:6px;height:6px;left:68%;bottom:8%;background:#7eb8d4;--dur:8s;--delay:3s;--max-opacity:0.2"></span>
+        </section>
+
+        <section id="part2">
+            <div class="split-screen">
+                <div class="split-side" style="background-image: url('assets/professor_lecturing.png');"></div>
+                <div class="split-side" style="background-image: url('assets/Gemini_Generated_Image_uumee6uumee6uume.png');"></div>
+            </div>
+            <div class="overlay"></div>
+            <span class="float-dot"
+                style="width:5px;height:5px;left:30%;bottom:12%;background:#c97c5d;--dur:11s;--delay:0.5s;--max-opacity:0.25"></span>
+            <span class="float-dot"
+                style="width:3px;height:3px;left:80%;bottom:25%;background:#c97c5d;--dur:9s;--delay:4s;--max-opacity:0.3"></span>
+        </section>
+
+        <section id="part3">
+            <div class="bg-layer" style="background-image: url('assets/student_quiet.png');"></div>
+            <div class="overlay"></div>
+            <span class="float-dot"
+                style="width:4px;height:4px;left:25%;bottom:30%;background:#9b84c4;--dur:8s;--delay:2s;--max-opacity:0.3"></span>
+            <span class="float-dot"
+                style="width:5px;height:5px;left:72%;bottom:15%;background:#9b84c4;--dur:12s;--delay:0s;--max-opacity:0.2"></span>
+            <div class="section-badge">03 - Grade Game</div>
+            <div class="interactive-trigger grade-game">
+                <div class="game-board" id="grade-board">
+                    <div class="board-grid"></div>
+                    <div class="student-bubble curious" id="bubble-curious">
+                        <div class="student-dot"></div>
+                        <div class="bubble-name">Curious</div>
+                    </div>
+                    <div class="student-bubble reflective" id="bubble-reflective">
+                        <div class="student-dot"></div>
+                        <div class="bubble-name">Reflective</div>
+                    </div>
+                    <div class="student-bubble collaborative" id="bubble-collaborative">
+                        <div class="student-dot"></div>
+                        <div class="bubble-name">Collaborative</div>
+                    </div>
+                    <div class="student-bubble quiet" id="bubble-quiet">
+                        <div class="student-dot"></div>
+                        <div class="bubble-name">Quiet</div>
+                    </div>
+                </div>
+                <p class="interactive-prompt">Select one bubble, then choose a grade.</p>
+                <div class="btn-group grade-buttons">
+                    <button class="choice-btn grade-btn" data-grade="A">A</button>
+                    <button class="choice-btn grade-btn" data-grade="B">B</button>
+                    <button class="choice-btn grade-btn" data-grade="C">C</button>
+                    <button class="choice-btn grade-btn" data-grade="D">D</button>
+                    <button class="choice-btn grade-btn" data-grade="F">F</button>
+                </div>
+                <div class="grade-feedback" id="grade-feedback" aria-live="polite"></div>
+                <div class="grade-ending" id="grade-ending" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <section id="part4">
+            <div class="bg-layer" id="bg-part4" style="background-image: url('assets/wide_lecture_hall.png');"></div>
+            <div class="overlay"></div>
+            <span class="float-dot"
+                style="width:6px;height:6px;left:18%;bottom:18%;background:#5d8c5d;--dur:10s;--delay:1.5s;--max-opacity:0.25"></span>
+            <span class="float-dot"
+                style="width:3px;height:3px;left:60%;bottom:10%;background:#5d8c5d;--dur:13s;--delay:3s;--max-opacity:0.3"></span>
+        </section>
+
+        <section id="part5">
+            <div class="split-screen">
+                <div class="split-side" style="background-image: url('assets/global_map.jpg');"></div>
+                <div class="split-side" style="background-image: url('assets/students_discussion.png');"></div>
+            </div>
+            <div class="overlay"></div>
+            <span class="float-dot"
+                style="width:5px;height:5px;left:40%;bottom:20%;background:#d4a04a;--dur:9s;--delay:2.5s;--max-opacity:0.3"></span>
+            <span class="float-dot"
+                style="width:4px;height:4px;left:70%;bottom:35%;background:#d4a04a;--dur:11s;--delay:0.5s;--max-opacity:0.2"></span>
+        </section>
+
+        <section id="part6">
+            <div class="bg-layer" style="background-image: url('assets/group_overhead.png');"></div>
+            <div class="overlay"></div>
+            <span class="float-dot"
+                style="width:4px;height:4px;left:22%;bottom:25%;background:#a8c5a0;--dur:10s;--delay:1s;--max-opacity:0.3"></span>
+            <span class="float-dot"
+                style="width:6px;height:6px;left:65%;bottom:12%;background:#a8c5a0;--dur:8s;--delay:3.5s;--max-opacity:0.2"></span>
+        </section>
+
+        <section id="bibliography">
+            <h2>References</h2>
+            <div class="bib-list">
+                <div class="bib-item">Bean, J. C., &amp; Peterson, D. (2023). Grading class participation: The problem of subjectivity. <em>Journal of Excellence in College Teaching</em>. <a href="https://doi.org/10.1002/tl.7403" target="_blank">https://doi.org/10.1002/tl.7403</a></div>
+                <div class="bib-item">DePaul University. (2024). Supporting international students in the classroom. <em>Teaching Commons</em>. <a href="https://resources.depaul.edu/teaching-commons/teaching-guides/inclusive-teaching/Pages/supporting-international-students.aspx" target="_blank">https://resources.depaul.edu/teaching-commons/teaching-guides/inclusive-teaching/Pages/supporting-international-students.aspx</a></div>
+                <div class="bib-item">Drexel University. (2024). Active and collaborative learning. <em>Center for the Advancement of STEM Teaching and Learning Excellence</em>. <a href="https://drexel.edu/teaching-and-learning/resources/active-and-collaborative-learning" target="_blank">https://drexel.edu/teaching-and-learning/resources/active-and-collaborative-learning</a></div>
+                <div class="bib-item">International Journal of Environmental Research and Public Health. (2024). Psychological challenges and coping strategies among international students. <em>International Journal of Environmental Research and Public Health</em>, <em>21</em>(9). <a href="https://www.mdpi.com/1660-4601/21/9/1232" target="_blank">https://www.mdpi.com/1660-4601/21/9/1232</a></div>
+                <div class="bib-item">University of Minnesota. (2024). Why use active learning? <em>Center for Educational Innovation</em>. <a href="https://cei.umn.edu/active-learning" target="_blank">https://cei.umn.edu/active-learning</a></div>
+            </div>
+            <div class="black-lion">Black Lion</div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
